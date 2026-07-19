@@ -1,0 +1,8 @@
+node_modules/ 
+build/ 
+*.wtns 
+*.zkey 
+*.ptau 
+artifacts/ 
+cache/ 
+.env 
